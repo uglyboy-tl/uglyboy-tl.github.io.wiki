@@ -34,3 +34,6 @@
   - [[CoreDNS：用 GO 写的高性能，高扩展性的DNS服务|CoreDNS]]
   - [[DDNS：动态 DNS 服务|DDNS]]
   - [[Nginx]]
+- 每日签到服务：
+  - [[青龙面板|qinglong]]
+  - [[每日签到集合|dailycheckin]]

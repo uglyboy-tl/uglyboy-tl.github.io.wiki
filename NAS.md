@@ -1,12 +1,12 @@
-硬件配件：
+## 硬件配件
 - [[树莓派]]
 - [[路由器]]
 
-操作系统：
+## 操作系统
 - [[Raspberry Pi OS|Raspbian]]
 - [[OpenMediaVault]]
  
-Docker 部署服务
+## Docker 部署服务
 - [[Docker 安装及其配套工具|Docker]]
 - [[Traefik 使用说明|Tradfik]] 
 - [[IPsec VPN 服务器|ipsec-vpn-server]]

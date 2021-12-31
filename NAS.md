@@ -20,8 +20,10 @@ Docker 部署服务
 - [[Gogs]]
 - [[Bitwarden：开源跨平台密码管理器|Bitwarden]]
 - [[Miniflux]]
-- [[Syncthing]]
-- [[MinIO]]
+- [[Syncthing：开源跨平台文件同步工具|Syncthing]]
+- [[MinIO：高性能对象存储|MinIO]]
+- [[gollum]]
+- [[n8n]]
 - 重要基础服务：
   - [[Aria2]]
   - [[frp]]

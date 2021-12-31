@@ -9,7 +9,7 @@
 ## Docker 部署服务
 - [[Docker 安装及其配套工具|Docker]]
   - [[Portainer|portainer]]
-  - [[watcher]]
+  - [[watchtower]]
 - [[Traefik 使用说明|Tradfik]] 
 - [[IPsec VPN 服务器|ipsec-vpn-server]]
 - 媒体套件

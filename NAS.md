@@ -3,7 +3,7 @@
 - [[路由器]]
 
 操作系统：
-- [[Raspberry Pi OS（Raspbian）]]
+- [[Raspberry Pi OS|Raspbian]]
 - [[OpenMediaVault]]
  
 Docker 部署服务

@@ -49,14 +49,11 @@ sudo wget https://github.com/bcicen/ctop/releases/download/0.7.6/ctop-0.7.6-linu
 sudo chmod +x /usr/local/bin/ctop
 ```
 
-### 部署 [[Portainer]]
+### 部署 Docker 配套工具
+- [[部署 Portainer|Portainer]]
+- [[部署 Watchtower|Watchtower]]
 
-
-### 部署 [[Watchtower]]
-
-
- 
-### Docker 部署服务
+### Docker 部署其他服务
 - [[Docker 安装及其配套工具|Docker]]
 - [[Traefik 使用说明|Tradfik]] 
 - [[IPsec VPN 服务器|ipsec-vpn-server]]

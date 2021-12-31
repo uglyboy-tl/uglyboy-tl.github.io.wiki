@@ -32,5 +32,5 @@
   - [[frp：一个可用于内网穿透的高性能的反向代理应用|frp]]
   - [[v2rayA：一个易用而强大的，专注于 Linux 的 V2Ray 客户端|v2rayA]]
   - [[CoreDNS：用 GO 写的高性能，高扩展性的DNS服务|CoreDNS]]
-  - [[DDNS]]
+  - [[DDNS：动态 DNS 服务|DDNS]]
   - [[Nginx]]

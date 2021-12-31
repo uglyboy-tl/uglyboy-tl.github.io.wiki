@@ -51,8 +51,8 @@ sudo chmod +x /usr/local/bin/ctop
 ```
 
 ## 部署 Docker 配套工具
-- [[部署 Portainer|Portainer]]
-- [[部署 Watchtower|Watchtower]]
+- [[部署 Portainer|portainer]]
+- [[部署 Watchtower|watchtower]]
 
 ## Docker 部署其他服务
 - [[Traefik 使用说明|Tradfik]] 

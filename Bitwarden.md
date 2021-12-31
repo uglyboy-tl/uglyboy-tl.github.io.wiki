@@ -1,6 +1,6 @@
 [Bitwarden](https://bitwarden.com/) 是一款开源的密码管理器，支持 Web、Chrome，Firefox、Opera 以及 Edge 浏览器插件，拥有 iOS、Android 客户端，采用本地加密，云同步的方式，支持自建服务端。
 ![](https://img.uglyboy.cn/image/2021/12/31/401nRQvd6jCkVSSx-6d5dff4873e10a84447164a9bfe30ac7.png)
-#### 部署服务端
+## 部署服务端
 ``` yaml
 version: "3"
 services :
@@ -16,7 +16,7 @@ services :
       - WEB_VAULT_ENABLE:true
 ```
 需要注意的是，服务端需要 https 才能正常访问和使用。
-#### 使用客户端
+## 使用客户端
 [官网](https://bitwarden.com/) 可以 [下载](https://bitwarden.com/download/) 各平台的客户端，尤其值得说的是，电脑上其实只要安装浏览器扩展即可使用。
 
 配置时注意：

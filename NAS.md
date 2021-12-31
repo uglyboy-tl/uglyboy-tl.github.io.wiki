@@ -30,7 +30,7 @@
 - 重要基础服务：
   - [[Aria2：免费轻量级命令行下载工具|aria2]]
   - [[frp]]
-  - [[v2rayA]]
-  - [[CoreDNS]]
+  - [[v2rayA：一个易用而强大的，专注于 Linux 的 V2Ray 客户端|v2rayA]]
+  - [[CoreDNS：用 GO 写的高性能，高扩展性的DNS服务|CoreDNS]]
   - [[DDNS]]
   - [[Nginx]]

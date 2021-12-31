@@ -54,7 +54,6 @@ sudo chmod +x /usr/local/bin/ctop
 - [[部署 Watchtower|Watchtower]]
 
 ### Docker 部署其他服务
-- [[Docker 安装及其配套工具|Docker]]
 - [[Traefik 使用说明|Tradfik]] 
 - [[IPsec VPN 服务器|ipsec-vpn-server]]
 - 媒体套件

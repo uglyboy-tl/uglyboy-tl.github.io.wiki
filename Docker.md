@@ -89,3 +89,30 @@ services :
 官方给出的默认启动命令在长期使用后会堆积非常多的标签为none的旧镜像，如果放任不管会占用大量的磁盘空间。要避免这种情况可以加入 `--cleanup` 选项，这样每次更新都会把旧的镜像清理掉。
 
 如果需要排除某些容器，可以将 com.centurylinklabs.watchtower.enable 设置为 false 。即在docker run命令中加入 `–label=com.centurylinklabs.watchtower.enable=false` 参数
+
+ 
+### Docker 部署服务
+- [[Docker 安装及其配套工具|Docker]]
+- [[Traefik 使用说明|Tradfik]] 
+- [[IPsec VPN 服务器|ipsec-vpn-server]]
+- 媒体套件
+  - [[Jellyfin]]
+  - [[Jackett]]
+  - [[Sonarr]]
+  - [[Radarr]]
+  - [[Bazarr]]
+  - [[updxy]]
+- [[Gogs]]
+- [[Bitwarden：开源跨平台密码管理器|Bitwarden]]
+- [[Miniflux]]
+- [[Syncthing：开源跨平台文件同步工具|Syncthing]]
+- [[MinIO：高性能对象存储|MinIO]]
+- [[gollum]]
+- [[n8n]]
+- 重要基础服务：
+  - [[Aria2]]
+  - [[frp]]
+  - [[v2rayA]]
+  - [[CoreDNS]]
+  - [[DDNS]]
+  - [[Nginx]]

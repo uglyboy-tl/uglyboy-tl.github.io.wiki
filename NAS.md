@@ -28,7 +28,7 @@
 - [[gollum]]
 - [[n8n]]
 - 重要基础服务：
-  - [[Aria2]]
+  - [[Aria2：免费轻量级命令行下载工具|aria2]]
   - [[frp]]
   - [[v2rayA]]
   - [[CoreDNS]]

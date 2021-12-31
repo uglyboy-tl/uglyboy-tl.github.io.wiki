@@ -1,3 +1,4 @@
+# CoreDNS | 用 GO 写的高性能，高扩展性的DNS服务
 [CoreDNS](https://coredns.io/) 是一个用 [Go](https://golang.org/) 编写的开源 [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) 服务器,通过 `插件模式` 极大地扩展自身功能，从而适用于不同的 `场景`。
 #### 基本部署
 ```yaml

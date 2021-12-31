@@ -1,3 +1,4 @@
+# Bitwarden | 开源跨平台密码管理器
 [Bitwarden](https://bitwarden.com/) 是一款开源的密码管理器，支持 Web、Chrome，Firefox、Opera 以及 Edge 浏览器插件，拥有 iOS、Android 客户端，采用本地加密，云同步的方式，支持自建服务端。
 ![](https://img.uglyboy.cn/image/2021/12/31/401nRQvd6jCkVSSx-6d5dff4873e10a84447164a9bfe30ac7.png)
 ## 部署服务端

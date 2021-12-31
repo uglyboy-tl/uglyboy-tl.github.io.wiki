@@ -1,5 +1,5 @@
 # Docker 使用指南
-### 安装 Docker
+## 安装 Docker
 下载脚本：
 ``` shell
 curl -fsSL https://get.docker.com -o get-docker.sh
@@ -20,7 +20,7 @@ sudo usermod -aG docker $USER
 
 **树莓派是 arm 架构的，所以不能使用x86平台的镜像，在使用 docker pull 拉取时，docker 会自动根据当前架构去查找是否有架构匹配的镜像，所以，如果是自制镜像，则需要分平台编译。**
 
-### 安装 Docker-compose
+## 安装 Docker-compose
 一般 Docker-compose 的安装需要 Python 环境和 pip 命令：
 ``` shell
 sudo apt-get install -y libffi-dev 
@@ -39,7 +39,7 @@ root@raspberrypi:~# docker --version
 root@raspberrypi:~# docker-compose --version
 ```
 
-### 安装 ctop
+## 安装 ctop
 [ctop](https://github.com/bcicen/ctop) 是一个命令行工具，作用是帮助我们查看和监控容器状态。[ctop](https://github.com/bcicen/ctop) 的意思也就是 container 的 top 命令。
 
 ![](https://img.uglyboy.cn/image/2021/12/31/ipdlN1tKKUYOtG7B-grid.gif)
@@ -50,11 +50,11 @@ sudo wget https://github.com/bcicen/ctop/releases/download/0.7.6/ctop-0.7.6-linu
 sudo chmod +x /usr/local/bin/ctop
 ```
 
-### 部署 Docker 配套工具
+## 部署 Docker 配套工具
 - [[部署 Portainer|Portainer]]
 - [[部署 Watchtower|Watchtower]]
 
-### Docker 部署其他服务
+## Docker 部署其他服务
 - [[Traefik 使用说明|Tradfik]] 
 - [[IPsec VPN 服务器|ipsec-vpn-server]]
 - 媒体套件

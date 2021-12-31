@@ -1,13 +1,13 @@
 # 私有云（家用）鼓捣指南
-## :joystick:硬件配件
+## :joystick: 硬件配件
 - [[树莓派]]
 - [[路由器]]
 
-## :computer:操作系统
+## :computer: 操作系统
 - [[Raspberry Pi OS|Raspbian]]
 - [[OpenMediaVault]]
  
-## :cd:Docker 部署服务
+## :cd: Docker 部署服务
 - [[Docker 安装及其配套工具|Docker]]
   - [[Portainer|portainer]]
   - [[watchtower]]

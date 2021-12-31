@@ -1,3 +1,4 @@
+# v2rayA | 一个易用而强大的，专注于 Linux 的 V2Ray 客户端
 [v2rayA](https://github.com/v2rayA/v2rayA) 是一个支持全局透明代理的 V2Ray Linux 客户端，同时兼容SS、SSR、Trojan(trojan-go)、PingTunnel协议。 [\[SSR支持清单\]](https://github.com/v2rayA/dist/shadowsocksR/blob/master/README.md#ss-encrypting-algorithm)
 
 `v2rayA` 致力于提供最简单的操作，满足绝大部分需求。

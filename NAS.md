@@ -18,7 +18,7 @@ Docker 部署服务
   - [[Bazarr]]
   - [[updxy]]
 - [[Gogs]]
-- [[Bitwarden \| 开源跨平台密码管理器|Bitwarden]]
+- [[Bitwarden：开源跨平台密码管理器|Bitwarden]]
 - [[Miniflux]]
 - [[Syncthing]]
 - [[MinIO]]

@@ -5,3 +5,4 @@ IPsec VPN 服务器.md: IPsec VPN.md
 IPsec VPN.md: ipsec-vpn-server.md
 Watchtower.md: watchtower.md
 Portainer.md: portainer.md
+Aria2.md: aria2.md

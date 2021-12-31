@@ -13,7 +13,7 @@
   - [[watchtower]]
 - [[Traefik 使用说明|Tradfik]] 
 - [[IPsec VPN 服务器|ipsec-vpn-server]]
-- :tv:媒体套件
+- 媒体套件
   - [[Jellyfin]]
   - [[Jackett]]
   - [[Sonarr]]

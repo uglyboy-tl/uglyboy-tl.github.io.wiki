@@ -39,3 +39,6 @@
 - [[n8n]]
 
 ## :technologist: 软件配置
+- [[zsh]]
+- [[tmux]]
+- [[ansible]]

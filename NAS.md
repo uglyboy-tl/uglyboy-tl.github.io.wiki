@@ -1,6 +1,7 @@
 # 私有云（家用）鼓捣指南
 ## :joystick: 硬件配件
 - [[树莓派]]
+  - [[Argon ONE V2 树莓派4B 铝合金外壳|argon-one-v2]]
 - [[路由器]]
 
 ## :computer: 操作系统

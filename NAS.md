@@ -38,8 +38,9 @@
 - [[MinIO：高性能对象存储|MinIO]]
 - [[gollum]]
 - [[n8n]]
+- [[Home Assistant 智能家居系统搭建指南|homeassistant]]
 
-## :technologist: 软件配置
+## :scroll: 软件配置
 - [[zsh]]
 - [[tmux]]
 - [[ansible]]

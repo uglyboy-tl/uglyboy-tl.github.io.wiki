@@ -1,6 +1,6 @@
 # 拾柒档案
-## 个人
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=uglyboy-tl&show_icons=true&theme=merko&locale=cn)](https://github.com/uglyboy-tl)
+## 学习计划
+* [[ESP8266]]
 
 ## 鼓捣
 - [[私有云（家用）鼓捣指南|NAS]]

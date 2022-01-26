@@ -5,14 +5,14 @@
 - [[路由器]]
 
 ## :computer: 操作系统
-- [[Raspberry Pi OS|Raspbian]]
+- [[Raspberry Pi OS|raspbian]]
 - [[OpenMediaVault]]
  
 ## :cd: Docker 部署服务
-- [[Docker 安装及其配套工具|Docker]]
+- [[Docker 安装及其配套工具|docker]]
   - [[Portainer|portainer]]
   - [[watchtower]]
-- [[Traefik 使用说明|Tradfik]] 
+- [[Traefik 使用说明|tradfik]] 
 - [[IPsec VPN 服务器|ipsec-vpn-server]]
 - 重要基础服务：
   - [[Aria2：免费轻量级命令行下载工具|aria2]]
@@ -22,20 +22,20 @@
   - [[DDNS：动态 DNS 服务|DDNS]]
   - [[Nginx]]
 - 媒体套件
-  - [[Jellyfin]]
-  - [[Jackett]]
-  - [[Sonarr]]
-  - [[Radarr]]
-  - [[Bazarr]]
+  - [[jellyfin]]
+  - [[jackett]]
+  - [[sonarr]]
+  - [[radarr]]
+  - [[bazarr]]
   - [[updxy]]
 - 每日签到服务：
   - [[青龙面板|qinglong]]
   - [[每日签到集合|dailycheckin]]
 - [[Gogs]]
-- [[Bitwarden：开源跨平台密码管理器|Bitwarden]]
+- [[Bitwarden：开源跨平台密码管理器|bitwarden]]
 - [[Miniflux:简约高效的自建 RSS 服务|miniflux]]
-- [[Syncthing：开源跨平台文件同步工具|Syncthing]]
-- [[MinIO：高性能对象存储|MinIO]]
+- [[Syncthing：开源跨平台文件同步工具|syncthing]]
+- [[MinIO：高性能对象存储|minio]]
 - [[gollum]]
 - [[n8n]]
 - [[Home Assistant 智能家居系统搭建指南|homeassistant]]

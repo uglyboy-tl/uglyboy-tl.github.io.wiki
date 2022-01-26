@@ -31,7 +31,7 @@
 - 每日签到服务：
   - [[青龙面板|qinglong]]
   - [[每日签到集合|dailycheckin]]
-- [[Gogs]]
+- [[Gogs：一款极易搭建的自助 Git 服务|gogs]]
 - [[Bitwarden：开源跨平台密码管理器|bitwarden]]
 - [[Miniflux:简约高效的自建 RSS 服务|miniflux]]
 - [[Syncthing：开源跨平台文件同步工具|syncthing]]

@@ -9,3 +9,4 @@ Aria2.md: aria2.md
 Miniflux.md: miniflux.md
 Bitwarden.md: bitwarden.md
 Docker.md: docker.md
+MinIO.md: minio.md

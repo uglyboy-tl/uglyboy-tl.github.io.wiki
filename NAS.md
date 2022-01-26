@@ -33,7 +33,7 @@
   - [[每日签到集合|dailycheckin]]
 - [[Gogs]]
 - [[Bitwarden：开源跨平台密码管理器|Bitwarden]]
-- [[Miniflux]]
+- [[Miniflux:简约高效的自建 RSS 服务|miniflux]]
 - [[Syncthing：开源跨平台文件同步工具|Syncthing]]
 - [[MinIO：高性能对象存储|MinIO]]
 - [[gollum]]

@@ -11,3 +11,4 @@ Bitwarden.md: bitwarden.md
 Docker.md: docker.md
 MinIO.md: minio.md
 Raspbian.md: raspbian.md
+Syncthing.md: syncthing.md

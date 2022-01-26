@@ -21,6 +21,14 @@
   - [[CoreDNS：用 GO 写的高性能，高扩展性的DNS服务|CoreDNS]]
   - [[DDNS：动态 DNS 服务|DDNS]]
   - [[Nginx]]
+- [[Gogs：一款极易搭建的自助 Git 服务|gogs]]
+- [[Bitwarden：开源跨平台密码管理器|bitwarden]]
+- [[Miniflux:简约高效的自建 RSS 服务|miniflux]]
+- [[Syncthing：开源跨平台文件同步工具|syncthing]]
+- [[MinIO：高性能对象存储|minio]]
+- [[gollum]]
+- [[n8n]]
+- [[Home Assistant 智能家居系统搭建指南|homeassistant]]
 - 媒体套件
   - [[jellyfin]]
   - [[jackett]]
@@ -31,14 +39,6 @@
 - 每日签到服务：
   - [[青龙面板|qinglong]]
   - [[每日签到集合|dailycheckin]]
-- [[Gogs：一款极易搭建的自助 Git 服务|gogs]]
-- [[Bitwarden：开源跨平台密码管理器|bitwarden]]
-- [[Miniflux:简约高效的自建 RSS 服务|miniflux]]
-- [[Syncthing：开源跨平台文件同步工具|syncthing]]
-- [[MinIO：高性能对象存储|minio]]
-- [[gollum]]
-- [[n8n]]
-- [[Home Assistant 智能家居系统搭建指南|homeassistant]]
 
 ## :scroll: 软件配置
 - [[zsh]]

@@ -4,6 +4,6 @@
 
 ## 鼓捣
 - [[私有云（家用）鼓捣指南|NAS]]
-- [[Docker 基础使用指南|Docker]]
+- [[Docker 基础使用指南|docker]]
 - [[Web3.0 尝试 | web3.0]]
 

@@ -6,6 +6,7 @@
 
 ## :computer: 操作系统
 - [[Raspberry Pi OS|raspbian]]
+  - [[桌面系统搭建 | desktop]]
 - [[OpenMediaVault]]
  
 ## :cd: Docker 部署服务

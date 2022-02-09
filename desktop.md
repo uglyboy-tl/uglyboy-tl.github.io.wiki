@@ -1,7 +1,7 @@
 # Linux 下极简桌面的搭建
 [TOC]
 ## 基本组件
-- xorg
+- xserver-xorg-input-libinput
 - nodm
 - bspwm
 - polybar

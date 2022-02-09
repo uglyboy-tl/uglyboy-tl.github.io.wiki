@@ -5,3 +5,5 @@
 - nodm
 - bspwm
 - polybar
+- x11-xserver-utils
+- rxvt

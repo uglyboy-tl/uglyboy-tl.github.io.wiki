@@ -2,6 +2,7 @@
 ## :joystick: 硬件配件
 - [[树莓派]]
   - [[Argon ONE V2 树莓派4B 铝合金外壳|argon-one-v2]]
+  - [[树莓派智能贴身管家|RGB_Cooling_HAT]]
 - [[路由器]]
 
 ## :computer: 操作系统
